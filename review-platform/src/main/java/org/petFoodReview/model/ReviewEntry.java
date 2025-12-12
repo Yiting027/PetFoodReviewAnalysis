@@ -9,8 +9,7 @@ import lombok.Setter;
 @NoArgsConstructor
 public class ReviewEntry {
     private int id;
-    private String customer;
-    private String date;
+    private String title;
     private String comment;
     private String sentiment;
 }

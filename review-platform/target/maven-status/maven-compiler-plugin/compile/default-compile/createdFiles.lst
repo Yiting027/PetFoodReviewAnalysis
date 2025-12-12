@@ -1,3 +1,4 @@
-org\petFoodReview\feedback\SentimentAnalyzer.class
+org\petFoodReview\helper\ReviewEntryParser.class
 org\petFoodReview\Main.class
 org\petFoodReview\model\ReviewEntry.class
+org\petFoodReview\review\SentimentAnalyzer.class
