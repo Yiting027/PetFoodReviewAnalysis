@@ -11,8 +11,8 @@ public class ReviewSentimentAnalyzer {
         System.out.println("Hello and welcome!");
 
         SentimentAnalyzer analyzer = new SentimentAnalyzer();
-        String inputFilePath = args[0] + ".txt";
-        String outputFilePath = args[0] + "_output.txt";
+        String inputFilePath = "petfood_review.txt";
+        String outputFilePath = "petfood_review_output.txt";
 
         try {
             System.out.println("Starting sentiment analysis...");
