@@ -2,16 +2,16 @@
 
 ## Summary Statistics
 
-Total Review Entries: 5
+Total Review Entries: 10
 Sentiment Distribution:
-- Neutral: 3 (60.0%)
-- Negative: 1 (20.0%)
-- Positive: 1 (20.0%)
+- Neutral: 5 (50.0%)
+- Negative: 1 (10.0%)
+- Positive: 4 (40.0%)
 ## Detailed Review Entries
 
 Review #1
 Title: Not well liked
-Comment: So disappointed that my babies leave this food in their dish on a regular basis. Hills has many excellent food products. Two of my babies that I rescued from Butte co gave a 5lb bag with each adoption. My babies loved it. Sadly they do not care for the wet food as much. Definitely not the Weight Management food. I guess no one likes diet food whether human or animal. Thankfully Chewy carries their basic Fancy Feast so we are back to that with portion control.
+Comment: So disappointed that my babies leave this food in their dish on a regular basis.
 Sentiment: Negative
 
 Review #2
@@ -31,6 +31,31 @@ Sentiment: Neutral
 
 Review #5
 Title: My cats love this stuff!
-Comment: they wait patiently for their breakfast treats and gobble it up. No stinky poops and no vomiting.
+Comment: Good food, they enjoyed it. No stinky poops and no vomiting.
+Sentiment: Positive
+
+Review #6
+Title: Good treat but very small
+Comment: A little too small for the price you pay, but my cats do love them. They are very creamy and smooth. I usually only purchase them when they are on sale.
+Sentiment: Positive
+
+Review #7
+Title: They love these
+Comment: My Tabby loves these because he also loves the chicken snacks in the bag too and the price was great!
+Sentiment: Neutral
+
+Review #8
+Title: Shrinkflation
+Comment: My cat loves these, but I hadn’t bought them in a while. When my order arrived, I was shocked to see the bag was barely 1/6 full, maybe 20 shrimp and some shrimp dust. Very disappointing.
+Sentiment: Positive
+
+Review #9
+Title: Cats yes, humans NO
+Comment: Hahaha these are enjoyed by one of my cats but they really smell so bad that I gag just opening the bag. Won’t buy them again.
+Sentiment: Neutral
+
+Review #10
+Title: Pricey
+Comment: Since these were a bit pricey and my cat would not eat these treats I will not be purchasing them again.
 Sentiment: Neutral
 

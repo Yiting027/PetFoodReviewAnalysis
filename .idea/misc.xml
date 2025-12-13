@@ -6,6 +6,8 @@
       <list>
         <option value="$PROJECT_DIR$/review-platform/pom.xml" />
         <option value="$PROJECT_DIR$/review_service/pom.xml" />
+        <option value="$PROJECT_DIR$/ReviewGeminiAnalyzerService/pom.xml" />
+        <option value="$PROJECT_DIR$/ReviewSentimentAnalyzerService/pom.xml" />
       </list>
     </option>
   </component>
